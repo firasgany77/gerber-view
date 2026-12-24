@@ -1,3 +1,7 @@
+
+
+
+
 # GerberView (C++)
 
 A fast Gerber and Excellon viewer for Windows in the spirit of ViewMate, with a layer-by-layer
@@ -19,7 +23,18 @@ This video walks through the core workflow for comparing two board designs:
 3. **Select the Diff area:** drag a rectangle over the area where both designs are present. GerberView uses this area to match each layer of one design to its counterpart in the other, then runs the Diff on the paired layers.
 4. **Select the export area:** drag a second rectangle over the area to capture. A screenshot of each layer pair in this area is saved to the output folder, together with an HTML and CSV report.
 
-<!-- Attach the demonstration video here. -->
+
+
+
+
+
+https://github.com/user-attachments/assets/117c4c79-9e8f-4e07-a0cc-78cade796fda
+
+
+
+
+
+
 
 ## Building
 
