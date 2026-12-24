@@ -1,0 +1,49 @@
+# CMake and Visual Studio build output
+out/
+build/
+build-*/
+cmake-build-*/
+.vs/
+.vscode/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+compile_commands.json
+Testing/
+
+# Compiled objects, executables, libraries, and debug files
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+*.pch
+*.res
+*.dmp
+*.user
+*.suo
+
+# Local settings, exports, and temporary files
+settings.json
+GerberDiff_*/
+*.log
+*.tmp
+*.bak
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
