@@ -10,6 +10,17 @@ the same keyboard shortcuts, and the same `settings.json`. It is numbered **1.5.
 
 ---
 
+## Demo
+
+This video walks through the core workflow for comparing two board designs:
+
+1. **Align (`L`):** place the two Gerber sets exactly on top of each other. After you pick the same drill hole in each design, all layers of the moved design are aligned accordingly: they are moved by the same amount along the X and Y axes, while the other design stays in place.
+2. **Diff (`D`):** overlay the two designs to highlight the differences between them.
+3. **Select the Diff area:** drag a rectangle over the area where both designs are present. GerberView uses this area to match each layer of one design to its counterpart in the other, then runs the Diff on the paired layers.
+4. **Select the export area:** drag a second rectangle over the area to capture. A screenshot of each layer pair in this area is saved to the output folder, together with an HTML and CSV report.
+
+<!-- Attach the demonstration video here. -->
+
 ## Building
 
 ### Visual Studio 2022 (recommended)
