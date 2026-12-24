@@ -25,14 +25,7 @@ This video walks through the core workflow for comparing two board designs:
 
 
 
-
-
-
-https://github.com/user-attachments/assets/117c4c79-9e8f-4e07-a0cc-78cade796fda
-
-
-
-
+https://github.com/user-attachments/assets/dd01340c-3f08-48f0-bca4-a184ab05930f
 
 
 
