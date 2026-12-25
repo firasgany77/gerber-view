@@ -1,16 +1,13 @@
-
-
-
-
 # GerberView (C++)
 
 A fast Gerber and Excellon viewer for Windows in the spirit of ViewMate, with a layer-by-layer
 **Diff** for comparing two board designs and a drill-to-drill **Align** tool.
 
-This is the C++17 version of GerberView. It is a 1:1 port of the Go version 1.4.9, with the same features,
-the same keyboard shortcuts, and the same `settings.json`. It is numbered **1.5.0** so you can tell it apart in the title bar.
+GerberView is written in **C++17**. The current version is **1.5.0**, shown in the title bar.
 
 `GerberView.exe` is a single file with no installer. It needs no runtime because the MSVC runtime is linked statically.
+
+**Quick start:** double-click `build.bat` (needs Visual Studio 2022 with the **Desktop development with C++** workload). It creates the `out` folder and builds `out\build\x64-release\GerberView.exe`. See [Building](#building) for other options.
 
 ---
 
@@ -234,7 +231,7 @@ The **Settings** menu holds:
 - whether to open the folder after an export;
 - the diff image resolution (2000–12000 px).
 
-Settings are saved in `%AppData%\GerberView\settings.json`. The Go version uses the same file.
+Settings are saved in `%AppData%\GerberView\settings.json`.
 
 ### Known limitations
 
