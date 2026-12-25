@@ -47,3 +47,6 @@ Desktop.ini
 *.pfx
 *.p12
 credentials.json
+
+# Demo video is attached separately in the README
+/Video.mp4
